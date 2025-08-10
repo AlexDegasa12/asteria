@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HAHAMOVE Beds</title>
+</head>
+<body>
+
+
+  <center>
+  <div>
+    <img src="hahamove.png.png" alt="HAHAMOVE Logo" height="400" width="1024">
+    <h1>HAHAMOVE</h1>
+  </div>
+</center>
+
+  <p>Welcome to HAHAMOVE, We have your needs</p>
+
+
+  <form>
+    <h2>Service Registration</h2>
+
+   <label for="email">Email:</label><br>
+<input type="email" id="email" name="email" placeholder="Enter your email" maxlength="50" required value="sample@email.com"><br><br>
+
+<label for="password">Password:</label><br>
+<input type="password" id="password" name="password" placeholder="Enter your password" maxlength="30" required value="12345678"><br><br>
+
+    <label for="address">Address:</label><br>
+    <input type="text" id="address" name="address" placeholder="Street Address" maxlength="100" required><br><br>
+
+    <label for="province">Province:</label><br>
+    <input type="text" id="province" name="province" placeholder="Province" maxlength="50" required><br><br>
+
+    <label for="blk">Blk:</label><br>
+    <input type="text" id="blk" name="blk" placeholder="Block Number" maxlength="10" required><br><br>
+
+    <label for="municipality">Municipality:</label><br>
+    <input type="text" id="municipality" name="municipality" placeholder="Municipality" maxlength="50" required><br><br>
+
+    <label for="zipcode">Zip Code:</label><br>
+    <input type="text" id="zipcode" name="zipcode" placeholder="Zip Code" maxlength="10" required><br><br>
+
+    <input type="tel" id="phone" name="phone"
+       placeholder="0917-123-4567"
+       maxlength="15"
+       pattern="09[0-9]{2}-[0-9]{3}-[0-9]{4}"
+       required>
+
+    <fieldset>
+      <legend>Gender:</legend>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label><br>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label><br>
+
+      <input type="radio" id="neutral" name="gender" value="neutral">
+      <label for="neutral">Neutral</label>
+    </fieldset><br>
+
+    <input type="submit" value="Submit">
+  </form>
+
+  <hr>
+
+<table cellpadding="10" cellspacing="10" border="0" align="center">
+  <tr>
+
+    <td valign="top">
+      <h3>Product 1: The Comfy Bed</h3>
+      <p>Price: ₱12,499</p>
+      <img src="comfy.png.png" alt="The Comfy Bed" width="300"><br><br>
+
+      <input type="checkbox" id="product1" name="products[]" value="Comfy Bed">
+      <label for="product1">Select Comfy Bed</label><br><br>
+
+      <label for="qty1">Quantity (1–5):</label><br>
+      <input type="number" id="qty1" name="qty1" min="1" max="5"><br><br>
+    </td>
+
+
+    <td valign="top">
+      <h3>Product 2: Wooden Bed</h3>
+      <p>Price: ₱9,999</p>
+      <img src="wooden.png.png" alt="Minecraft Bed" width="300"><br><br>
+
+      <input type="checkbox" id="product2" name="products[]" value="Wooden Bed">
+      <label for="product2">Select Wooden Bed</label><br><br>
+
+      <label for="qty2">Quantity (1–5):</label><br>
+      <input type="number" id="qty2" name="qty2" min="1" max="5"><br><br>
+    </td>
+
+
+    <td valign="top">
+      <h3>Product 3: Elegant Bed</h3>
+      <p>Price: ₱14,999</p>
+      <img src="elegant.png.png" alt="Elegant Bed" width="300"><br><br>
+
+      <input type="checkbox" id="product3" name="products[]" value="Elegant Bed">
+      <label for="product3">Select Elegant Bed</label><br><br>
+
+      <label for="qty3">Quantity (1–5):</label><br>
+      <input type="number" id="qty3" name="qty3" min="1" max="5"><br><br>
+    </td>
+  </tr>
+</table>
+<hr>
+
+  <h2>Feedback</h2>
+  <p>Bayawak123@example.com</p>
+<video width="640" height="360" controls>
+  <source src="reviews.mp4.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+  <label for="feedback">Your Feedback:</label><br>
+  <textarea id="feedback" name="feedback" rows="5" cols="50" placeholder="Write your feedback here..."></textarea><br><br>
+
+  <input type="submit" value="Submit Feedback">
+
+</body>
+</html>
